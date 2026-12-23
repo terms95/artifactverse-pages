@@ -73,7 +73,7 @@ try{
   </div>
 
   <a class="cta" href="https://payhip.com/b/oKb6Y" target="_blank" rel="noopener"
-     onclick="if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'buy-click-box-ar',title:'Buy click - Box',event:true})}">
+     onclick="if(window.goatcounter&&window.goatcounter.count){var c=(new URLSearchParams(location.search)).get('utm_campaign')||'none';window.goatcounter.count({path:'buy-click-box-ar-'+c,title:'Buy click - Box',event:true})}">
      اشتري بـ١ دولار على Payhip
      <small>الدفع على Payhip — بطاقة أو PayPal</small>
   </a>
