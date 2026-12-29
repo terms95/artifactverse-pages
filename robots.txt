@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://terms95.github.io/artifactverse-pages/sitemap.xml
