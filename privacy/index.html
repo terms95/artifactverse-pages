@@ -47,6 +47,20 @@ code { font-family:monospace; font-size:8.6pt; direction:ltr; unicode-bidi:embed
 <li>مفيش مشتريات داخل التطبيق، فمفيش بيانات دفع عندنا خالص.</li>
 </ul>
 
+
+<h2>٢-أ. الأذونات اللي التطبيق بيطلبها</h2>
+<p>اللعبة بتطلب الأذونات دي بس، وكلها لسبب واضح:</p>
+<table>
+<thead><tr><th style="width:38%">الإذن</th><th style="width:62%">ليه</th></tr></thead>
+<tbody>
+<tr><td><code>INTERNET</code></td><td>عرض الإعلانات — التطبيق مش بيبعت أي حاجة تانية.</td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td>معرفة إن فيه اتصال قبل طلب الإعلان.</td></tr>
+<tr><td><code>VIBRATE</code></td><td>اهتزاز بسيط عند الإصابة — مش بيجمع أي بيانات.</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code><br><span class="small">مع أذونات خدمات الإعلانات المرتبطة بها</span></td><td>معرّف الإعلان اللي بتحتاجه مكتبة Google AdMob (تفاصيله في القسم ٣).</td></tr>
+</tbody>
+</table>
+<p>التطبيق <b>مش بيطلب</b> كاميرا، مايكروفون، جهات اتصال، موقع، صور، أو أي إذن حسّاس تاني.</p>
+
 <h2>٣. اللي مزوّد الإعلانات بيجمعه</h2>
 <p>اللعبة بتعرض إعلانات عن طريق <b>Google AdMob</b> (حزمة Google Mobile Ads SDK). الحزمة دي بتجمع وبتشارك البيانات التالية تلقائيًا لأغراض <b>الإعلانات والتحليلات ومنع الاحتيال</b>:</p>
 <table>
