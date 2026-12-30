@@ -44,6 +44,19 @@ code { font-family:monospace; font-size:8.6pt; direction:ltr; unicode-bidi:embed
 <li>The game has no in-app purchases, so we hold no payment data.</li>
 </ul>
 
+
+<h2>2a. Permissions the app requests</h2>
+<table>
+<thead><tr><th style="width:38%">Permission</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><code>INTERNET</code></td><td>Serving ads. Nothing else leaves the device.</td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Checking for a connection before requesting an ad.</td></tr>
+<tr><td><code>VIBRATE</code></td><td>A short haptic on hits. Collects no data.</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code><br><span class="small">with related ad-services permissions</span></td><td>The advertising ID the Google AdMob SDK needs (see section 3).</td></tr>
+</tbody>
+</table>
+<p>The app does <b>not</b> request camera, microphone, contacts, location, photos, or any other sensitive permission.</p>
+
 <h2>3. What the advertising provider collects</h2>
 <p>The game shows ads through <b>Google AdMob</b> (Google Mobile Ads SDK), which automatically collects and shares the following for advertising, analytics and fraud prevention:</p>
 <table>
